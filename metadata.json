@@ -1,0 +1,6 @@
+{
+  "name": "Traffic Architect",
+  "description": "A 3D road building and traffic management simulation game. Connect expanding city buildings, manage delivery routes, unlock new road types, and prevent city-wide traffic gridlock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
